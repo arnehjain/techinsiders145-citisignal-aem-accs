@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: "https://author-p201708-e2087372.adobeaemcloud.com/bin/franklin.delivery/woutervangeluwe/techinsiders145-citisignal-aem-accs/main"
+    type: "markup"
+    suffix: ".html"
+folders:
+  /products/: /products/default   
